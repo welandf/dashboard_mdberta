@@ -1,0 +1,9 @@
+/.vscode/
+/.venv/
+/venv/
+__pycache__/
+*.py[cod]
+.env
+.env.local
+/.streamlit/secrets.toml
+/mdeberta-v3-email-promo-ner/training_args.bin
